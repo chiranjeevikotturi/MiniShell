@@ -1,0 +1,39 @@
+# MPLAB X generated build files
+dist/
+build/
+nbproject/private/
+
+# Compiled object files
+*.o
+*.obj
+*.p1
+*.p2
+*.p3
+
+# Executable / hex / elf / map / lst / bin files
+*.elf
+*.hex
+*.cof
+*.map
+*.lst
+*.bin
+*.asm
+
+# Backup and temporary files
+*~
+*.bak
+*.tmp
+*.swp
+
+# Windows system files
+desktop.ini
+Thumbs.db
+
+# IDE files (optional)
+*.user
+*.layout
+*.settings
+*.log
+
+# Output of simulator/debugger (optional)
+*.dbg
